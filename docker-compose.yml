@@ -3,5 +3,11 @@ services:
     image: vsantosmt/modern-portfolio:${TAG_VERSION}
     build: ./frontend
     container_name: frontend
-    ports:
-      - "80:80"
+    expose:
+      - "80"
+    networks:
+      - web
+
+networks:
+  web:
+    external: true

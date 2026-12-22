@@ -1,0 +1,9 @@
+# Portfólio (domínio principal)
+vgsenterprise.world {
+	reverse_proxy frontend:80
+}
+
+# Nataly - landing page estática (nginx:alpine na porta 80)
+nataly.vgsenterprise.world {
+	reverse_proxy nataly:80
+}
