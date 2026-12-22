@@ -1,3 +1,8 @@
+# E-mail para avisos de expiração dos certificados Let's Encrypt
+{
+	email santos.viniciusmt@gmail.com
+}
+
 # Portfólio (domínio principal)
 vgsenterprise.world {
 	reverse_proxy frontend:80
